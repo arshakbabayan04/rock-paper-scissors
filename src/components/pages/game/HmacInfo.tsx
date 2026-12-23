@@ -3,6 +3,7 @@ import { useEffect } from "react";
 interface HmacInfoProps {
   computerHmac: string | null;
   computerMove: string | null;
+  computerMoveId: string | undefined;
   computerSecret: string | null;
   onClose: () => void;
 }
@@ -11,6 +12,7 @@ const HmacInfo = ({
   computerHmac,
   computerMove,
   computerSecret,
+  computerMoveId,
   onClose,
 }: HmacInfoProps) => {
   useEffect(() => {
@@ -63,6 +65,14 @@ const HmacInfo = ({
 
             <p className="mb-4 font-semibold text-white">
               {computerMove}
+            </p>
+
+            <p className="mb-2 text-xs tracking-widest text-gray-400">
+              COMPUTER MOVE ID
+            </p>
+
+            <p className="mb-4 font-semibold text-white">
+              {computerMoveId}
             </p>
 
             <p className="mb-2 text-xs tracking-widest text-gray-400">

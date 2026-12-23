@@ -167,6 +167,7 @@ const Game = () => {
         <HmacInfo
           computerHmac={computerHmac}
           computerMove={computerMove?.playerMove ?? null}
+          computerMoveId={computerMove?.id}
           computerSecret={computerSecret}
           onClose={() => setIsHmacModalOpen(false)}
         />
