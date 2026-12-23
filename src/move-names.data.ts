@@ -1,0 +1,17 @@
+export const MOVE_NAMES = [
+  "Phoenix",
+  "Shadow",
+  "Osiris",
+  "Stormbreaker",
+  "Nightfall",
+  "Titan",
+  "Vortex",
+  "Thunder",
+  "Inferno",
+  "Oblivion",
+  "Nemesis",
+  "Eclipse",
+  "Reaper",
+  "Dragon",
+  "Phantom",
+]
