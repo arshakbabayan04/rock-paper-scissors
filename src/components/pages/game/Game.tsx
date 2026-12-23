@@ -129,7 +129,7 @@ const Game = () => {
                 type="button"
                 disabled={!isMovesConfigValid || isProcessing || !computerHmac || !!result}
                 onClick={() => onChooseMove(move)}
-                className="min-h-[64px] rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 font-semibold tracking-wider text-gray-300 transition hover:border-cyan-400/40 hover:bg-cyan-400/10 hover:text-cyan-400 cursor-pointer transition-all duration-150 active:scale-95 active:bg-cyan-400/20 active:border-cyan-400 disabled:cursor-not-allowed disabled:opacity-40"
+                className="min-h-[64px] rounded-xl border border-white/10 bg-white/[0.04] px-4 py-3 font-semibold tracking-wider text-gray-300 transition hover:border-cyan-400/40 hover:bg-cyan-400/10 hover:text-cyan-400 cursor-pointer transition-all duration-150 active:scale-95 active:bg-cyan-400/20 active:border-cyan-400 disabled:cursor-not-allowed disabled:opacity-40 truncate"
               >
                 {move.playerMove}
               </button>
