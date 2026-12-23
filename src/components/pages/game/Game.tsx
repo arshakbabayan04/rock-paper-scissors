@@ -155,7 +155,7 @@ const Game = () => {
             <button
               type="button"
               onClick={() => navigate("/")}
-              className="rounded-xl border border-white/10 bg-white/[0.04] px-8 py-3 text-sm font-semibold tracking-widest text-gray-400 transition hover:border-cyan-400/40 hover:bg-cyan-400/10 hover:text-cyan-400 cursor-pointer"
+              className="rounded-xl border border-white/10 bg-white/[0.05] px-8 py-3 text-sm font-semibold tracking-widest text-gray-400 transition hover:border-cyan-400/40 hover:bg-cyan-400/10 hover:text-cyan-400 cursor-pointer"
             > 
               BACK
             </button>
